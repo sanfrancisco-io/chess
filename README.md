@@ -4,7 +4,6 @@ A beautiful, fully functional chess game built with React, Vite, and Framer Moti
 
 ![Chess Game](https://img.shields.io/badge/React-18.2-blue)
 ![Vite](https://img.shields.io/badge/Vite-4.4-646CFF)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-10.16-FF0055)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ## ✨ Features
@@ -42,7 +41,5 @@ A beautiful, fully functional chess game built with React, Vite, and Framer Moti
 2. **Install dependencies**
     ```bash
     npm install
-
-    ```bash
     npm run dev
     Navigate to http://localhost:5173
