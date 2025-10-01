@@ -1,16 +1,48 @@
-# React + Vite
+# ♟️ Chess Game - React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful, fully functional chess game built with React, Vite, and Framer Motion. No chess libraries used - all game logic implemented from scratch!
 
-Currently, two official plugins are available:
+![Chess Game](https://img.shields.io/badge/React-18.2-blue)
+![Vite](https://img.shields.io/badge/Vite-4.4-646CFF)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-10.16-FF0055)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+### Game Mechanics
+- ✅ **Complete Chess Rules** - All standard chess rules implemented
+- ✅ **All Piece Movements** - Pawn, Rook, Knight, Bishop, Queen, King
+- ✅ **Move Validation** - Only legal moves allowed
+- ✅ **Check Detection** - Alerts when king is in check
+- ✅ **Checkmate Detection** - Automatic game end
+- ✅ **Turn-Based Gameplay** - Alternating white and black turns
+- ✅ **Captured Pieces Tracker** - See all captured pieces
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Visual Features
+- 🎨 **Beautiful UI** - Modern gradient design
+- 🎯 **Valid Move Highlighting** - Visual indicators for legal moves
+- 📍 **Last Move Highlight** - Shows previous move
+- ⚠️ **Check Alert** - Dramatic notification on check/checkmate
+- 📱 **Responsive Design** - Works on mobile and desktop
 
-## Expanding the ESLint configuration
+## 🚀 Quick Start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/sanfrancisco-io/chess
+   cd chess-game
+
+2. **Install dependencies**
+    ```bash
+    npm install
+
+    ```bash
+    npm run dev
+    Navigate to http://localhost:5173
